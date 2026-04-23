@@ -1,0 +1,220 @@
+JAVASCRIPT BASICS – SIMPLE NOTES
+
+--------------------------------
+VARIABLES (let, const)
+--------------------------------
+What is a variable?
+A container to store data.
+
+Why do we need variables?
+To store and reuse values in a program.
+
+Can a program work without variables?
+Very limited. You need variables to store data.
+
+let vs const
+let → can change value later
+const → cannot be reassigned
+
+When to use:
+Use let → when value will change
+Use const → when value stays the same
+
+If you reassign const:
+It gives an error ❌
+
+Reassignment vs Mutation:
+Reassignment → changing the whole value
+Mutation → changing inside the value (like object/array)
+
+const object:
+You can change inside it ✅
+But you cannot replace it ❌
+
+--------------------------------
+SCOPE
+--------------------------------
+Block scope → variables inside { } only work there
+
+Example:
+{
+  let x = 5;
+}
+x ❌ (not accessible outside)
+
+let and const both follow block scope ✅
+
+--------------------------------
+HOISTING & TDZ
+--------------------------------
+Can you use variable before declaring?
+No (with let and const)
+
+Temporal Dead Zone (TDZ):
+Time between variable creation and declaration where it cannot be used
+
+--------------------------------
+DATA TYPES
+--------------------------------
+String → "Hello"
+Number → 10, 3.5
+Boolean → true / false
+
+null → empty value
+undefined → not assigned yet
+
+--------------------------------
+COMPLEX TYPES
+--------------------------------
+Object → key-value pairs
+Array → list of values
+
+Difference:
+Array = ordered list
+Object = named values
+
+--------------------------------
+ADVANCED TYPES
+--------------------------------
+Symbol → unique value
+BigInt → very big numbers
+
+--------------------------------
+TYPE COERCION
+--------------------------------
+Automatic type change
+
+Implicit → happens automatically
+Explicit → you convert manually
+
+== vs ===
+== → checks value only
+=== → checks value + type (better)
+
+Falsy values:
+false, 0, "", null, undefined, NaN
+
+"0" → truthy ✅
+[] → truthy ✅
+
+--------------------------------
+OPERATORS
+--------------------------------
+Arithmetic → + - * / %
+
+Division → gives result
+Modulus (%) → remainder
+
+Comparison → true or false
+
+Logical:
+&& → AND (both true)
+|| → OR (one true)
+! → NOT (reverse)
+
+Ternary:
+condition ? yes : no
+
+Nullish (??):
+Only checks null or undefined
+
+--------------------------------
+CONTROL FLOW
+--------------------------------
+if/else → decision making
+switch → many conditions
+
+Loops → repeat code
+
+Types:
+for → fixed loop
+while → runs while true
+do...while → runs at least once
+
+for...in → objects
+for...of → arrays
+
+break → stop loop
+continue → skip one step
+
+--------------------------------
+FUNCTIONS
+--------------------------------
+Function → reusable block of code
+
+Why?
+Avoid repeating code
+
+Types:
+Function declaration
+Function expression
+Arrow function → shorter
+
+Arrow functions:
+No own "this"
+
+Parameters:
+No argument → undefined
+Default → set value
+Rest → many values (...args)
+
+--------------------------------
+SCOPE & CLOSURES
+--------------------------------
+Global → everywhere
+Function → inside function
+Block → inside {}
+
+Lexical scope:
+Function uses variables from where it was created
+
+Closure:
+Function remembers variables even after it runs
+
+--------------------------------
+THIS KEYWORD
+--------------------------------
+this → current object
+
+Global → window
+Object → that object
+
+call, apply, bind → control this
+
+Arrow functions:
+this does NOT change
+
+--------------------------------
+DOM
+--------------------------------
+DOM → structure of HTML
+
+querySelector → get one element
+querySelectorAll → get many
+
+Create element:
+document.createElement()
+
+Add to page:
+appendChild()
+
+classList → add/remove classes
+dataset → custom data
+
+--------------------------------
+EVENTS
+--------------------------------
+Event → user action (click, type)
+
+addEventListener → listens for event
+
+Click → runs function
+
+Event bubbling → child to parent
+Event capturing → parent to child
+
+Event delegation:
+Use one parent instead of many children
+
+preventDefault → stop default action
+stopPropagation → stop bubbling
